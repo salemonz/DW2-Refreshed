@@ -41,3 +41,7 @@ See [Troubleshooting](../../wiki/Troubleshooting), or open an [issue](../../issu
 Yes, GenAI is used in my workflow.
 
 This repository holds release downloads and the wiki only. Each release is named `<Mod-name>-v<version>`.
+
+---
+
+If you enjoy my mods, consider supporting me on [Ko-fi](https://ko-fi.com/L6Z62BTGFY).
